@@ -5,6 +5,6 @@ Do some work on a branch. When it's done, you'll probably find that you've falle
     git rebase upstream/master 
 (fix any conflicts)
 
-    git push
+    git push -f
 
 If you don't have a pull request, make one now. If you had one already, the git push will update it.
