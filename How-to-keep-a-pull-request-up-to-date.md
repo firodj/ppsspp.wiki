@@ -3,6 +3,7 @@ Do some work on a branch. When it's done, you'll probably find that you've falle
     git remote add upstream https://github.com/hrydgard/ppsspp.git   (if you haven't already)
     git fetch upstream
     git rebase upstream/master 
+    git submodule update
 (fix any conflicts)
 
     git push -f
