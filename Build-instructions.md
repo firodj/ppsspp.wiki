@@ -15,7 +15,7 @@ Now, the actual building:
 
 Use Visual Studio 2010+, Visual C++ Express is fine. Open the solution and just build,
 it'll work. You may just need to set up a path or two to the Windows SDK (which includes the DX SDK)
-nowadays.
+nowadays. A step-by-step compiling guide can be found [here](http://forums.ppsspp.org/showthread.php?tid=5231).
 
 
 ###Building for Android
