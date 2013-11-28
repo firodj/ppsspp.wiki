@@ -141,7 +141,6 @@ Finally, you are ready to compile. Go to ppsspp/Blackberry/ and run:
 
     ./build.sh
 
-To build for the simulator, run `./simulator-build.sh` instead.
 If you are on Windows, you will need GNU and CMake to run the bash scripts.
 
 ###Building for Symbian
