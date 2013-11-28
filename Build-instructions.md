@@ -91,6 +91,9 @@ on homebrew. Just follow the basic build instructions afterwards.
 Currently the user interface is identical to Android's, operated
 with the mouse. A Qt-based interface is planned.
 
+Alternatively, you can use the Qt frontend by compiling the PPSSPPQt.pro in
+the Qt/ directory with `qmake` or [QtCreator 2.6+][qt-creator].
+
 ###Building for Android using CMake (not recommended, see above)
 
 To build for Android using CMake, first you must set the ANDROID\_NDK environment
@@ -138,10 +141,8 @@ Finally, you are ready to compile. Go to ppsspp/Blackberry/ and run:
 
     ./build.sh
 
-If you are on Windows, you will need GNU and CMake to run the bash script.
-
-Alternatively, you can use the Qt frontend by compiling the PPSSPPQt.pro in
-the Qt/ directory with `qmake` from the NDK or [QtCreator 2.6+][qt-creator].
+To build for the simulator, run `./simulator-build.sh` instead.
+If you are on Windows, you will need GNU and CMake to run the bash scripts.
 
 ###Building for Symbian
 
