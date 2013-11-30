@@ -82,6 +82,16 @@ This is called `libsdl1.2-dev` on Debian/Ubuntu, `SDL-devel` on Fedora/RHEL,
 Currently the user interface is identical to Android's, operated
 with the mouse.
 
+For building the package via command-line, you will need to install `qt4-qmake` and `libqt4-dev` and other components that stated above. After installing these package components, simply open up the terminal and:
+
+    cd /path/to/ppsspp/Qt
+
+    qmake-qt4 PPSSPPQt.pro
+
+    make
+
+**Note:** Qt5 is not currently supported. You might need to edit the Qt version settings in Qt Creator.
+
 ###Building for OSX
 
 Install the Xcode Command Line Tools and, using macports, fink or
