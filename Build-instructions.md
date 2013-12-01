@@ -84,10 +84,9 @@ with the mouse.
 
 For building the package via command-line, you will need to install `qt4-qmake` and `libqt4-dev` and other components that stated above. After installing these package components, simply open up the terminal and:
 
-    cd /path/to/ppsspp/Qt
-
-    qmake-qt4 PPSSPPQt.pro
-
+    mkdir buildQt
+    cd buildQt
+    qmake-qt4 ~/path/to/ppsspp/Qt/PPSSPPQt.pro
     make
 
 **Note:** Qt5 is not currently supported. You might need to edit the Qt version settings in Qt Creator.
