@@ -12,7 +12,9 @@ in order to get the "native" library.
 ###Prerequisites
 
 Mac OSX requires the Xcode Command Line Tools.
+
 Linux requires `build-essential` (includes packages such as gcc/g++).
+
 For builds using CMake, a minimum version of 2.8.8 is required.
 
 Now, the actual building:
