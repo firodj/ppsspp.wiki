@@ -89,8 +89,6 @@ For building the package via command-line, you will need to install `qt4-qmake` 
     qmake-qt4 ~/path/to/ppsspp/Qt/PPSSPPQt.pro
     make
 
-**Note:** Qt5 is not currently supported. You might need to edit the Qt version settings in Qt Creator.
-
 ###Building for OSX
 
 Install the Xcode Command Line Tools and, using macports, fink or
