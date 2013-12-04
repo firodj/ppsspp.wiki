@@ -9,6 +9,12 @@ run:
  
 in order to get the "native" library.
 
+###Prerequisites
+
+Mac OSX requires the Xcode Command Line Tools.
+Linux requires `build-essential` (includes packages such as gcc/g++).
+For builds using CMake, a minimum version of 2.8.8 is required.
+
 Now, the actual building:
 
 ###Building for Windows
@@ -88,14 +94,6 @@ You will need to add the GCCE 4.6.3 variant to Symbian\tools\sbs\lib\config\vari
 ```
 
 Then simply compile the PPSSPPQt.pro with `qmake` from the SDK or the included QtCreator.
-
-###Building for OSX
-
-Install the Xcode Command Line Tools and, using macports, fink or
-homebrew, install the SDL development headers. This is called `sdl`
-on homebrew. Just follow the basic build instructions afterwards.
-
-Then follow the instructions for Linux (either Qt or SDL).
 
 ### CMake (Other platforms)
 
