@@ -21,8 +21,9 @@ Now, the actual building:
 
 ###Building for Windows
 
-Use Visual Studio 2010+, Visual C++ Express is fine. Open the solution and just build,
-it'll work. You may just need to set up a path or two to the Windows SDK (which includes the DX SDK)
+Use Visual Studio 2010+, Visual C++ Express is fine. Open the
+solution and just build, it'll work. You may just need to set up
+a path or two to the Windows SDK (which includes the DX SDK)
 nowadays. A step-by-step compiling guide can be found [here](http://forums.ppsspp.org/showthread.php?tid=5231).
 
 
@@ -40,11 +41,10 @@ or, on Windows:
 
 in android/. You may need to tweak the paths in the ab file.
 
-Then just open the project in Eclipse and run on your device. When you make changes to
-the native code, you may have to refresh or add a few spaces to PPSSPPActivity.java for
-Eclipse to rebuild the APK when you run it on your device the next time.
-
-There's an alternate method of building for Android using CMake below.
+Then just open the project in Eclipse and run on your device.
+When you make changes to the native code, you may have to refresh
+or add a few spaces to PPSSPPActivity.java for Eclipse to rebuild
+the APK when you run it on your device the next time.
 
 ### Building for Qt platforms (recommended)
 
@@ -122,6 +122,8 @@ Currently the user interface is identical to Android's, operated
 with the mouse.
 
 ###Building for Android (CMake)
+
+This is not recommended and may not be maintained. Please use the method mentioned earlier.
 
 To build for Android using CMake, first you must set the ANDROID\_NDK environment
 variable to point to the path of your NDK install. This is done on
