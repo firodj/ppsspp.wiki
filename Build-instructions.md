@@ -48,7 +48,7 @@ run:
     cmake path/to/ppsspp
     make
 
-Alternatively, run b.sh which will create the directory for you.
+Alternatively, run `b.sh` which will create the directory for you.
 
 You can specify the -G parameter to cmake to choose a generator.
 The `NMake Makefiles`, `Visual Studio 11` (projects + sln),
