@@ -38,34 +38,11 @@ Eclipse to rebuild the APK when you run it on your device the next time.
 
 There's an alternate method of building for Android using CMake below.
 
+### Building for Qt platforms (recommended)
 
-###Other platforms
-
-PPSSPP currently uses CMake for its build system. In order
-to build for most systems, create a `build` directory and
-run:
-
-    cmake path/to/ppsspp
-    make
-
-Alternatively, run `b.sh` which will create the directory for you.
-
-You can specify the -G parameter to cmake to choose a generator.
-The `NMake Makefiles`, `Visual Studio 11` (projects + sln),
-`GNU Makefiles` and `Unix Makefiles` generators have been tested.
-
-Of course in-tree builds are supported, but that makes cleanup
-harder to do; with out-of-tree builds you can just remove the
-`build` directory.
-
-Note: There is also a Qt frontend available. Simply open
-PPSSPPQt.pro in [Qt Creator 2.6+][qt-creator] and press run. The
-Qt frontend currently supports Windows, Linux, Blackberry 10,
-Symbian and Meego.
-
-###Building for Linux/BSD/Meego Harmattan/Pandora/etc
-
-Qt (recommended)
+The Qt frontend currently supports Windows, Linux, Mac OSX,
+Blackberry 10, Symbian, Meego and any other platform that has
+Qt available.
 
 A Qt-based frontend is available in the Qt/ dir.
 Open PPSSPPQt.pro with [Qt Creator 2.6+][qt-creator].
@@ -73,84 +50,15 @@ Install libsdl1.2 if you want to use USB Gamepad.
 If the build has an error about QAudioOutput:
 - Install the package "qtmobility-dev"
 
-SDL
+For building the package via command-line, you will need to
+ensure Qt4 or Qt5 is installed for your target platform
+(on Linux: `qt4-qmake` and `libqt4` for Qt4). After installing
+these package components, simply open up the terminal and:
 
-Alternatively, install the libsdl1.2 (SDL 1.2) development headers.
-This is called `libsdl1.2-dev` on Debian/Ubuntu, `SDL-devel` on Fedora/RHEL,
-`sdl12` on BSD ports.
-
-Currently the user interface is identical to Android's, operated
-with the mouse.
-
-For building the package via command-line, you will need to install `qt4-qmake` and `libqt4-dev` and other components that stated above. After installing these package components, simply open up the terminal and:
-
-    mkdir buildQt
-    cd buildQt
     qmake-qt4 ~/path/to/ppsspp/Qt/PPSSPPQt.pro
     make
 
-###Building for OSX
-
-Install the Xcode Command Line Tools and, using macports, fink or
-homebrew, install the SDL development headers. This is called `sdl`
-on homebrew. Just follow the basic build instructions afterwards.
-
-Currently the user interface is identical to Android's, operated
-with the mouse. A Qt-based interface is planned.
-
-Alternatively, you can use the Qt frontend by compiling the PPSSPPQt.pro in
-the Qt/ directory with `qmake` or [QtCreator 2.6+][qt-creator].
-
-###Building for Android using CMake (not recommended, see above)
-
-To build for Android using CMake, first you must set the ANDROID\_NDK environment
-variable to point to the path of your NDK install. This is done on
-windows cmd with `set ANDROID_NDK=X:\...`, on bourne shells with
-`export ANDROID_NDK=/path/to/ndk`, and on C shells with
-`setenv ANDROID_NDK /path/to/ndk`.
-
-Create a `build-android` directory and inside it run:
-
-    cmake -DCMAKE_TOOLCHAIN_FILE=path/to/ppsspp/android/android.toolchain.cmake path/to/ppsspp
-    make
-
-After `make` finishes, it will have created the needed .so files in
-path/to/ppsspp/android/libs/armeabi-v7a. You can now use the build.xml
-in the android/ dir to build the final executable, or import the android/
-folder as an existing project in Eclipse.
-
-Note that Eclipse won't notice if you have made changes to the C++ code.
-Introduce a meaningless change to a random .java file such as a whitespace
-to get Eclipse to rebuild the project.
-
-Also note that the `Visual Studio` generators aren't compatible with compilers
-other than Microsoft's, but `NMake Makefiles` works fine.
-
-###Building for iOS
-
-Create a `build-ios` directory and inside it run:
-
-    cmake -DCMAKE_TOOLCHAIN_FILE=../ios/ios.toolchain.cmake -GXcode ..
-
-Then open the generated project in Xcode.
-
-For more information, see: http://code.google.com/p/ios-cmake/wiki/HowTo
-
-###Building for Blackberry
-
-To build for Blackberry, you must first have the [latest Native SDK][blackberry-ndk] installed.
-
-To set up your environment for cross-compiling you must then use:
-
-    source ~/bbndk/bbndk-env.sh
-
-Finally, you are ready to compile. Go to ppsspp/Blackberry/ and run:
-
-    ./build.sh
-
-If you are on Windows, you will need GNU and CMake to run the bash scripts.
-
-###Building for Symbian
+###Building for Symbian (Qt)
 
 To build for Symbian, you need:
 
@@ -180,6 +88,87 @@ You will need to add the GCCE 4.6.3 variant to Symbian\tools\sbs\lib\config\vari
 ```
 
 Then simply compile the PPSSPPQt.pro with `qmake` from the SDK or the included QtCreator.
+
+###Building for OSX
+
+Install the Xcode Command Line Tools and, using macports, fink or
+homebrew, install the SDL development headers. This is called `sdl`
+on homebrew. Just follow the basic build instructions afterwards.
+
+Then follow the instructions for Linux (either Qt or SDL).
+
+### CMake (Other platforms)
+
+PPSSPP currently uses CMake on platforms that do not have Qt installed
+and wish to target SDL or native (iOS/Android/Blackberry) frontends.
+In order to build for most systems, create a build directory and run:
+
+    cmake path/to/ppsspp
+    make
+
+Alternatively, run `b.sh`, on Linux, which will create the directory for you.
+
+You can specify the -G parameter to cmake to choose a generator.
+The `NMake Makefiles`, `Visual Studio 11` (projects + sln),
+`GNU Makefiles` and `Unix Makefiles` generators have been tested.
+
+SDL
+
+To target the SDL frontend, install the libsdl1.2 (SDL 1.2) development headers.
+This is called `libsdl1.2-dev` on Debian/Ubuntu, `SDL-devel` on Fedora/RHEL,
+`sdl12` on BSD ports. Then follow the instructions above.
+
+Currently the user interface is identical to Android's, operated
+with the mouse.
+
+###Building for Android (CMake)
+
+To build for Android using CMake, first you must set the ANDROID\_NDK environment
+variable to point to the path of your NDK install. This is done on
+windows cmd with `set ANDROID_NDK=X:\...`, on bourne shells with
+`export ANDROID_NDK=/path/to/ndk`, and on C shells with
+`setenv ANDROID_NDK /path/to/ndk`.
+
+Create a build directory and inside it run:
+
+    cmake -DCMAKE_TOOLCHAIN_FILE=path/to/ppsspp/android/android.toolchain.cmake path/to/ppsspp
+    make
+
+After `make` finishes, it will have created the needed .so files in
+path/to/ppsspp/android/libs/armeabi-v7a. You can now use the build.xml
+in the android/ dir to build the final executable, or import the android/
+folder as an existing project in Eclipse.
+
+Note that Eclipse won't notice if you have made changes to the C++ code.
+Introduce a meaningless change to a random .java file such as a whitespace
+to get Eclipse to rebuild the project.
+
+Also note that the `Visual Studio` generators aren't compatible with compilers
+other than Microsoft's, but `NMake Makefiles` works fine.
+
+###Building for iOS (CMake)
+
+Create a build directory and inside it run:
+
+    cmake -DCMAKE_TOOLCHAIN_FILE=path/to/ppsspp/ios/ios.toolchain.cmake -GXcode path/to/ppsspp
+
+Then open the generated project in Xcode.
+
+For more information, see: http://code.google.com/p/ios-cmake/wiki/HowTo
+
+###Building for Blackberry (CMake)
+
+To build for Blackberry, you must first have the [latest Native SDK][blackberry-ndk] installed.
+
+To set up your environment for cross-compiling you must then use:
+
+    source ~/bbndk/bbndk-env.sh
+
+Finally, you are ready to compile. Go to ppsspp/Blackberry/ and run:
+
+    ./build.sh
+
+If you are on Windows, you will need GNU and CMake to run the bash scripts.
 
 
 [ppsspp-repo]: <https://github.com/hrydgard/ppsspp>
