@@ -74,8 +74,8 @@ To build for Symbian, you need:
 
 2) Symbian Qt libraries. You can find these in the final Nokia Qt SDK or online.
 
-3) Set up your SDK to use Symbian GCCE 4.6.3. See a tutorial here: http://www.summeli.fi/?p=4220
-You will need to add the GCCE 4.6.3 variant to Symbian\tools\sbs\lib\config\variants.xml as follows:
+3) Set up your SDK to use Symbian GCCE 4.6.3. See a tutorial [here](http://www.summeli.fi/?p=4220).
+You will need to add the following to Symbian\tools\sbs\lib\config\variants.xml:
 
 ```
     <var name="gcce4_6_3" extends="gcce_base">
