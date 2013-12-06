@@ -60,7 +60,7 @@ If the build has an error about QAudioOutput:
 
 For building the package via command-line, you will need to
 ensure Qt4 or Qt5 is installed for your target platform
-(on Linux: `qt4-qmake` and `libqt4` for Qt4). After installing
+(on Linux: Development libraries of `qt4-qmake`, `libqt4-opengl` and `libqt4` for Qt4). After installing
 these package components, simply open up the terminal and:
 
     qmake-qt4 ~/path/to/ppsspp/Qt/PPSSPPQt.pro
