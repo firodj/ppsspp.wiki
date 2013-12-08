@@ -11,16 +11,15 @@ in order to get the "native" library.
 
 ###Prerequisites
 
-Windows:
-* Microsoft Visual Studio 2010 or higher. Visual C++ Express is fine.
+Host Platforms:
+* Windows :: Microsoft Visual Studio 2010 or higher. Visual C++ Express is fine.
+* Linux :: `build-essential` (includes packages such as gcc/g++).
+* Mac OSX :: Xcode Command Line Tools.
 
-Linux:
-* `build-essential` (includes packages such as gcc/g++).
-
-Mac OSX:
-* Xcode Command Line Tools.
-
-For builds using CMake, a minimum version of 2.8.8 is required.
+Build Systems or Frontends:
+* CMake :: Minimum version of 2.8.8 is required.
+* Qt :: Minimum version of 4.7 is required.
+* SDL :: Minimum version of 1.2.1 is required.
 
 Now, the actual building:
 
