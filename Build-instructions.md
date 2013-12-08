@@ -12,14 +12,14 @@ in order to get the "native" library.
 ###Prerequisites
 
 Host Platforms:
-* Windows :: Microsoft Visual Studio 2010 or higher. Visual C++ Express is fine.
-* Linux :: `build-essential` (includes packages such as gcc/g++).
-* Mac OSX :: Xcode Command Line Tools.
+* **Windows ::** Microsoft Visual Studio 2010 or higher. Visual C++ Express is fine.
+* **Linux ::** `build-essential` (includes packages such as gcc/g++).
+* **Mac OSX ::** Xcode Command Line Tools.
 
 Build Systems or Frontends:
-* CMake **::** Minimum version of 2.8.8 is required.
-* Qt **::** Minimum version of 4.7 is required. All versions of Qt5 are known to work.
-* SDL **::** To target the SDL frontend, install the libsdl1.2 development headers. This is called libsdl1.2-dev on Debian/Ubuntu, SDL-devel on Fedora/RHEL, sdl12 on BSD ports.
+* **CMake ::** Minimum version of 2.8.8 is required.
+* **Qt ::** Minimum version of 4.7 is required. All versions of Qt5 are known to work.
+* **SDL ::** To target the SDL frontend, install the libsdl1.2 development headers. This is called libsdl1.2-dev on Debian/Ubuntu, SDL-devel on Fedora/RHEL, sdl12 on BSD ports.
 
 Now, the actual building:
 
