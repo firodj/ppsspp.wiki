@@ -136,7 +136,7 @@ windows cmd with `set ANDROID_NDK=X:\...`, on bourne shells with
 
 Then run the script:
 
-    ./b.sh
+    ./b.sh --android
 
 After this completes successfully, it will have created the needed .so files in
 path/to/ppsspp/android/libs/armeabi-v7a. You can now use the build.xml
@@ -154,7 +154,7 @@ other than Microsoft's, but `NMake Makefiles` works fine.
 
 Run the script:
 
-    ./b.sh
+    ./b.sh --ios
 
 Then open the generated project in Xcode.
 
