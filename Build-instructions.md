@@ -107,11 +107,12 @@ In order to build for most systems, create a build directory and run:
     cmake path/to/ppsspp
     make
 
-Alternatively, run `b.sh`, on Linux, which will create the directory for you.
-
 You can specify the -G parameter to cmake to choose a generator.
 The `NMake Makefiles`, `Visual Studio 11` (projects + sln),
 `GNU Makefiles` and `Unix Makefiles` generators have been tested.
+
+Alternatively, run `b.sh`, on Linux, which will create the directory for you.
+If you are on Windows, you will need GNU and CMake to run the bash scripts.
 
 SDL
 
@@ -133,12 +134,11 @@ windows cmd with `set ANDROID_NDK=X:\...`, on bourne shells with
 `export ANDROID_NDK=/path/to/ndk`, and on C shells with
 `setenv ANDROID_NDK /path/to/ndk`.
 
-Create a build directory and inside it run:
+Then run the script:
 
-    cmake -DCMAKE_TOOLCHAIN_FILE=path/to/ppsspp/android/android.toolchain.cmake path/to/ppsspp
-    make
+    ./b.sh
 
-After `make` finishes, it will have created the needed .so files in
+After this completes successfully, it will have created the needed .so files in
 path/to/ppsspp/android/libs/armeabi-v7a. You can now use the build.xml
 in the android/ dir to build the final executable, or import the android/
 folder as an existing project in Eclipse.
@@ -152,9 +152,9 @@ other than Microsoft's, but `NMake Makefiles` works fine.
 
 ###Building for iOS (CMake)
 
-Create a build directory and inside it run:
+Run the script:
 
-    cmake -DCMAKE_TOOLCHAIN_FILE=path/to/ppsspp/ios/ios.toolchain.cmake -GXcode path/to/ppsspp
+    ./b.sh
 
 Then open the generated project in Xcode.
 
@@ -168,11 +168,9 @@ To set up your environment for cross-compiling you must then use:
 
     source ~/bbndk/bbndk-env.sh
 
-Finally, you are ready to compile. Go to ppsspp/Blackberry/ and run:
+Finally, you are ready to compile. Run the script:
 
-    ./build.sh
-
-If you are on Windows, you will need GNU and CMake to run the bash scripts.
+    ./b.sh
 
 
 [ppsspp-repo]: <https://github.com/hrydgard/ppsspp>
