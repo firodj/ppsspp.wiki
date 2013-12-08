@@ -17,9 +17,9 @@ Host Platforms:
 * Mac OSX :: Xcode Command Line Tools.
 
 Build Systems or Frontends:
-* CMake :: Minimum version of 2.8.8 is required.
-* Qt :: Minimum version of 4.7 is required.
-* SDL :: Minimum version of 1.2.1 is required.
+* CMake **::** Minimum version of 2.8.8 is required.
+* Qt **::** Minimum version of 4.7 is required. All versions of Qt5 are known to work.
+* SDL **::** To target the SDL frontend, install the libsdl1.2 development headers. This is called libsdl1.2-dev on Debian/Ubuntu, SDL-devel on Fedora/RHEL, sdl12 on BSD ports.
 
 Now, the actual building:
 
@@ -56,7 +56,7 @@ Qt available.
 
 A Qt-based frontend is available in the Qt/ dir.
 Open PPSSPPQt.pro with [Qt Creator 2.6+][qt-creator].
-Install libsdl1.2 if you want to use USB Gamepad.
+Install SDL 1.2 if you want to use USB Gamepad.
 If the build has an error about QAudioOutput:
 - Install the package "qtmobility-dev"
 
@@ -115,15 +115,6 @@ The `NMake Makefiles`, `Visual Studio 11` (projects + sln),
 
 Alternatively, run `b.sh`, on Linux, which will create the directory for you.
 If you are on Windows, you will need GNU and CMake to run the bash scripts.
-
-SDL
-
-To target the SDL frontend, install the libsdl1.2 (SDL 1.2) development headers.
-This is called `libsdl1.2-dev` on Debian/Ubuntu, `SDL-devel` on Fedora/RHEL,
-`sdl12` on BSD ports. Then follow the instructions above.
-
-Currently the user interface is identical to Android's, operated
-with the mouse.
 
 ###Building for Android (CMake)
 
