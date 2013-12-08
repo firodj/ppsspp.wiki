@@ -17,7 +17,7 @@ in order to get the "native" library.
 * **Mac OSX ::** Xcode Command Line Tools.
 * **Android ::** You should have the latest SDK and NDK installed.
 * **Blackberry ::** You should have the [latest Native SDK][blackberry-ndk] installed. Minimum version of 10.2.0 is required.
-* **Symbian ::** You need [GCC 4.6.3][symbian-gcc] from Mentor Graphics and the final edition of Symbian Qt libraries. You can find these in the final Nokia Qt SDK or online.
+* **Symbian ::** You need [GCC 4.6.3][symbian-gcc] from Mentor Graphics and the final edition of the Nokia Qt SDK.
 
 **Build Systems or Frontends**
 * **CMake ::** Minimum version of 2.8.8 is required.
