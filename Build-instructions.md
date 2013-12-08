@@ -11,9 +11,14 @@ in order to get the "native" library.
 
 ###Prerequisites
 
-Mac OSX requires the Xcode Command Line Tools.
+Windows:
+* Microsoft Visual Studio 2010 or higher. Visual C++ Express is fine.
 
-Linux requires `build-essential` (includes packages such as gcc/g++).
+Linux:
+* `build-essential` (includes packages such as gcc/g++).
+
+Mac OSX:
+* Xcode Command Line Tools.
 
 For builds using CMake, a minimum version of 2.8.8 is required.
 
@@ -21,11 +26,9 @@ Now, the actual building:
 
 ###Building for Windows
 
-Use Visual Studio 2010+, Visual C++ Express is fine. Open the
-solution and just build, it'll work. You may just need to set up
-a path or two to the Windows SDK (which includes the DX SDK)
+Open the solution and just build, it'll work. You may just need
+to set up a path or two to the Windows SDK (which includes the DX SDK)
 nowadays. A step-by-step compiling guide can be found [here](http://forums.ppsspp.org/showthread.php?tid=5231).
-
 
 ###Building for Android
 
