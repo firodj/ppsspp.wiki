@@ -11,10 +11,13 @@ in order to get the "native" library.
 
 ###Prerequisites
 
-**Host Platforms**
+**Platforms**
 * **Windows ::** Microsoft Visual Studio 2010 or higher. Visual C++ Express is fine.
 * **Linux ::** `build-essential` (includes packages such as gcc/g++).
 * **Mac OSX ::** Xcode Command Line Tools.
+* **Android ::** You should have the latest SDK and NDK installed.
+* **Blackberry ::** You should have the [latest Native SDK][blackberry-ndk] installed. Minimum version of 10.2.0 is required.
+* **Symbian ::** You need [GCC 4.6.3][symbian-gcc] from Mentor Graphics and the final edition of Symbian Qt libraries. You can find these in the final Nokia Qt SDK or online.
 
 **Build Systems or Frontends**
 * **CMake ::** Minimum version of 2.8.8 is required.
@@ -70,13 +73,8 @@ these package components, simply open up the terminal and:
 
 ###Building for Symbian (Qt)
 
-To build for Symbian, you need:
-
-1) [GCC 4.6.3][symbian-gcc] from Mentor Graphics.
-
-2) Symbian Qt libraries. You can find these in the final Nokia Qt SDK or online.
-
-3) Set up your SDK to use Symbian GCCE 4.6.3. See a tutorial [here](http://www.summeli.fi/?p=4220).
+To build for Symbian, you need to first set up your SDK
+to use Symbian GCCE 4.6.3. See a tutorial [here](http://www.summeli.fi/?p=4220).
 
 You will need to add the following to Symbian\tools\sbs\lib\config\variants.xml:
 
@@ -155,9 +153,7 @@ For more information, see: http://code.google.com/p/ios-cmake/wiki/HowTo
 
 ###Building for Blackberry (CMake)
 
-To build for Blackberry, you must first have the [latest Native SDK][blackberry-ndk] installed.
-
-To set up your environment for cross-compiling you must then use:
+To set up your environment for cross-compiling you must use:
 
     source ~/bbndk/bbndk-env.sh
 
