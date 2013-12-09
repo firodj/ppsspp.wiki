@@ -172,3 +172,11 @@ Finally, you are ready to compile. Run the script:
     "http://developer.blackberry.com/native"
 [symbian-gcc]: <http://www.mentor.com/embedded-software/sourcery-tools/sourcery-codebench/editions/lite-edition/>
     "http://www.mentor.com/embedded-software/sourcery-tools/sourcery-codebench/editions/lite-edition/"
+
+
+###Building For Linux (Clang 3.4)
+
+In order to build it under Clang environment, you will need `clang-3.4` packages from the repository and install it. Then, you will need to run the command to locate where is `bits/c++config.h`:
+
+    locate bits/c++config.h
+Usually, the `c++config.h` located at `/usr/include/<arch>/c++/<version>/bits` depending kinds of machine and installation. After located the `c++config.h` and other header file components, simply copy the `c++config.h` and other header files to `/usr/include/c++/<version>/bits` and placed it into the location in order to make Clang building the project without problems.
