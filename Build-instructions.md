@@ -180,3 +180,10 @@ In order to build it under Clang environment, you will need `clang-3.4` packages
 
     locate bits/c++config.h
 Usually, the `c++config.h` located at `/usr/include/<arch>/c++/<version>/bits` depending kinds of machine and installation. After located the `c++config.h` and other header file components, simply copy the `c++config.h` and other header files to `/usr/include/c++/<version>/bits` and placed it into the location in order to make Clang building the project without problems.
+
+Clang works perfectly with Cmake build method, so you might need to do something before building it is run the command to set the Clang as the working compiler before building it via Cmake method:
+
+    export CC=clang
+    export CXX=clang++
+
+You can also put these command into `.bashrc` file to make it as a default compiler. 
