@@ -19,6 +19,7 @@ ms | MainSettings
 sc | Screen
 sy | System
 ps | PostShaders
+u | Upgrade
 
 Example syntax in code:
 ```c++
