@@ -13,6 +13,7 @@ e | Error
 ge | General
 ga | Game
 gr | Graphics
+iz | InstallZip
 km | KeyMapping
 mc | MappableControls
 ms | MainSettings
