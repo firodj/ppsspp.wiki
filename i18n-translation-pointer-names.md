@@ -18,6 +18,7 @@ km | KeyMapping
 mc | MappableControls
 ms | MainSettings
 sc | Screen
+st | Store
 sy | System
 ps | PostShaders
 u | Upgrade
