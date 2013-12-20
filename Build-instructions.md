@@ -71,7 +71,6 @@ these package components, simply open up the terminal and:
     qmake-qt4 ~/path/to/ppsspp/Qt/PPSSPPQt.pro
     make
 
-Note: You can also build it under Qt5, just install the `qt5-qmake` package and build it with `qmake' which uses current latest Qt version.
 
 ###Building for Symbian (Qt)
 
