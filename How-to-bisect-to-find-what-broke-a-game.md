@@ -32,11 +32,18 @@ git bisect bad
 
 And then go back to the previous step and checkout / submodule update an older version until you find the working one.  You can try going back farther, like 500 commits or 1000.  Bisecting 100 commits is still not a ton of steps, don't worry.
 
-From here on it automatically picks a new revision (using the most optimal choices it can) to test next. Just keep answering it by compiling, and then using git bisect good, or git bisect bad. Don't forget to git submodule update before compiling each time.
+From here on it automatically picks a new revision (using the most optimal choices it can) to test next. Just keep answering it by compiling, and then using `git bisect good`, or `git bisect bad`. Don't forget to `git submodule update` before compiling each time.
 
 If you run into a revision that can't be compiled, you can just skip it:
+```
 git bisect skip
+```
 
 In the worst case, if you have to skip a lot, git will give you a range of commits that could have been the cause. If you don't have to skip much, it should pinpoint the exact one.
 
 Then just update the issue or forum post with what git tells you.
+
+To return to the current version, you can exit bisect with the command
+```
+git bisect reset
+```
