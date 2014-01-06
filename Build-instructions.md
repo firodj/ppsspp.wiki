@@ -54,7 +54,7 @@ the APK when you run it on your device the next time.
 ### Building for Qt platforms (recommended)
 
 The Qt frontend currently supports Windows, Linux, Mac OSX,
-Blackberry 10, Symbian, Meego and any other platform that has
+Blackberry 10, Symbian, Meego, Maemo and any other platform that has
 Qt available.
 
 A Qt-based frontend is available in the Qt/ dir.
