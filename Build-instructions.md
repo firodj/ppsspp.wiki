@@ -13,7 +13,7 @@ in order to get the "native" library.
 
 **Platforms**
 * **Windows ::** Microsoft Visual Studio 2010 or higher. Visual C++ Express is fine.
-* **Linux ::** `build-essential` (includes packages such as gcc/g++).
+* **Linux ::** gcc/g++. Debian/Ubuntu uses the `build-essential` package. Fedora/RHEL uses the "Development Tools" package group.
 * **Mac OSX ::** Xcode Command Line Tools.
 * **Android ::** You should have the latest SDK and NDK installed.
 * **Blackberry ::** You should have the [latest Native SDK][blackberry-ndk] installed. Minimum version of 10.2.0 is required.
