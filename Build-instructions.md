@@ -151,7 +151,7 @@ other than Microsoft's, but `NMake Makefiles` works fine.
     cmake -DCMAKE_TOOLCHAIN_FILE=../ios/ios.toolchain.cmake
     open *.xcodeproj
 
-Then just use Xcode to build and run.
+Then just use Xcode to build and run. See https://github.com/hrydgard/ppsspp/issues/5441 for some troubleshooting information.
 
 ###Building for iOS (CMake)
 
