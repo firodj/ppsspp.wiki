@@ -18,6 +18,7 @@ in order to get the "native" library.
 * **Android ::** You should have the latest SDK and NDK installed.
 * **Blackberry ::** You should have the [latest Native SDK][blackberry-ndk] installed. Minimum version of 10.2.0 is required.
 * **Symbian ::** You need [GCC 4.6.3][symbian-gcc] from Mentor Graphics and the final edition of the Nokia Qt SDK.
+* **iOS** ::** A Mac with OSX Mavericks and Xcode installed.
 
 **Build Systems or Frontends**
 * **CMake ::** Minimum version of 2.8.8 is required.
@@ -141,6 +142,16 @@ to get Eclipse to rebuild the project.
 
 Also note that the `Visual Studio` generators aren't compatible with compilers
 other than Microsoft's, but `NMake Makefiles` works fine.
+
+###Building for iOS (unknown's method)
+
+    rm -rf build-ios
+    mkdir build-ios
+    cd build-ios
+    cmake -DCMAKE_TOOLCHAIN_FILE=../ios/ios.toolchain.cmake
+    open *.xcodeproj
+
+Then just use Xcode to build and run.
 
 ###Building for iOS (CMake)
 
