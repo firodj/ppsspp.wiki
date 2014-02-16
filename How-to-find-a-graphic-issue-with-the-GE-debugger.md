@@ -12,7 +12,7 @@ Some issues, like the screen showing entirely black, may not be graphical issues
 
 5. If that takes too long, you can click "Step Tex" or "Step Draw" to go faster.  But, you eventually need to click "Step Prim" and have it highlight the area that has the problem.  If you pass it with "Step Tex", you'll have to start over from "Step Frame".
 
-6. Copy (screenshot is fine, Ctrl-C also works) each of the tabs in the GE debugger.  Especially important are Settings and Texture.  A screenshot of the previews at the top is also helpful (the left one is the current texture.)
+6. Copy (screenshot is fine, Ctrl-C also works) each of the tabs in the GE debugger.  It's a good idea to resize the height tall as possible if doing screenshots.  Especially important are Settings and Texture.  A screenshot of the previews at the top is also helpful (the left one is the current texture.)
 
 7. Post these in a bug (you can drag and drop upload or put them on some external site, up to you.)
 
