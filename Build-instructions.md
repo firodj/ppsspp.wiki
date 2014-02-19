@@ -12,7 +12,7 @@ in order to get the "native" library.
 ###Prerequisites
 
 **Platforms**
-* **Windows ::** Microsoft Visual Studio 2010 or higher. Visual C++ Express is fine.
+* **Windows ::** Microsoft Visual Studio 2013 (or Express for Windows Desktop) or higher.
 * **Linux ::** gcc/g++. Debian/Ubuntu uses the `build-essential` package. Fedora/RHEL uses the "Development Tools" package group.
 * **Mac OSX ::** Xcode Command Line Tools.
 * **Android ::** You should have the latest SDK and NDK installed.
