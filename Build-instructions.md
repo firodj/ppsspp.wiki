@@ -171,7 +171,9 @@ Please note that SDL is **NOT** statically linked. Anyone who attempts to execut
 
 The PPSSPP.app bundle will be in /path/to/ppsspp/build-ios-fat/Release-iphoneos/PPSSPP.app.
 
-You may then scp or afc it to /Applications/, rebuild SpringBoard uicache, then launch PPSSPP.
+You may then scp or afc it to /Applications/ and launch PPSSPP.
+
+If this is your first time installing PPSSPP to your iOS device, you may need to run `uicache` as mobile in a terminal session to rebuild the SpringBoard UICache, or simply reboot.
 
 ###Building for iOS (unknown's method)
 
