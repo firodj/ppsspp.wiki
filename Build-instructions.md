@@ -14,11 +14,11 @@ in order to get the "native" library.
 **Platforms**
 * **Windows ::** Microsoft Visual Studio 2013 (or Express for Windows Desktop) or higher.
 * **Linux ::** gcc/g++. Debian/Ubuntu uses the `build-essential` package. Fedora/RHEL uses the "Development Tools" package group.
-* **Mac OSX ::** Xcode Command Line Tools.
+* **Mac OS X ::** Xcode Command Line Tools. You will also need [Homebrew](http://brew.sh/) installed with the `sdl` package (`brew install sdl`).
 * **Android ::** You should have the latest SDK and NDK installed.
 * **Blackberry ::** You should have the [latest Native SDK][blackberry-ndk] installed. Minimum version of 10.2.0 is required.
 * **Symbian ::** You need [GCC 4.6.3][symbian-gcc] from Mentor Graphics and the final edition of the Nokia Qt SDK.
-* **iOS** ::** A Mac with OSX Mavericks and Xcode installed.
+* **iOS ::** OS X 10.9 Mavericks with Xcode 5 installed, preferably with iPhoneOS7.0.sdk. If compiling an unsigned binary intended for jailbroken platforms, you also need [iOSOpenDev](http://iosopendev.com/) installed with a patched iPhoneOS SDK (`iod-setup sdk`)
 
 **Build Systems or Frontends**
 * **CMake ::** Minimum version of 2.8.8 is required.
