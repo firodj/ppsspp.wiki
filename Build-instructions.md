@@ -143,6 +143,21 @@ to get Eclipse to rebuild the project.
 Also note that the `Visual Studio` generators aren't compatible with compilers
 other than Microsoft's, but `NMake Makefiles` works fine.
 
+###Building for iOS (Karen/angelXwind's method)
+
+    cd /path/to/ppsspp/
+    git pull
+    git submodule update --init
+    git submodule update
+    mkdir /path/to/ppsspp/build-ios-fat/
+    cd /path/to/ppsspp/build-ios-fat/
+    cmake -DCMAKE_TOOLCHAIN_FILE=/path/to/ppsspp/ios/ios.toolchain.cmake -GXcode /path/to/ppsspp/
+    xcodebuild -configuration Release
+
+The PPSSPP.app bundle will be in /path/to/ppsspp/build-ios-fat/Release-iphoneos/PPSSPP.app.
+
+You may then scp or afc it to /Applications/, rebuild SpringBoard uicache, then launch PPSSPP.
+
 ###Building for iOS (unknown's method)
 
     rm -rf build-ios
