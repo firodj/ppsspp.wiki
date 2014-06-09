@@ -17,8 +17,13 @@ in order to get the "native" library.
 * **Mac OS X ::** Xcode Command Line Tools. You will also need [Homebrew](http://brew.sh/) installed with the `sdl` package (`brew install sdl`).
 * **Android ::** You should have the latest SDK and NDK installed.
 * **Blackberry ::** You should have the [latest Native SDK][blackberry-ndk] installed. Minimum version of 10.2.0 is required.
-* **Symbian ::** You need [GCC 4.6.3][symbian-gcc] from Mentor Graphics and the final edition of the Nokia Qt SDK.
+* **Symbian ::** You need [GCC 4.7.3][symbian-gcc] from xsacha's github and the final edition of the Nokia Qt SDK.
 * **iOS ::** OS X 10.9 Mavericks with Xcode 5 installed, preferably with iPhoneOS7.0.sdk. If compiling an unsigned binary intended for jailbroken platforms, you also need [iOSOpenDev](http://iosopendev.com/) installed with a patched iPhoneOS SDK (`iod-setup sdk`)
+
+**Compilers**
+* **GCC ::** Minimum version of 4.7.3 is required. Anything earlier will be unable to do c++11
+* **Clang ::** Minimum version of 3.3 is required.
+* **MSVC ::** Minimum version of MSVC 2012 is required. Anything earlier will be unable to do c++11 
 
 **Build Systems or Frontends**
 * **CMake ::** Minimum version of 2.8.8 is required.
@@ -75,19 +80,21 @@ Note: If you want to build under Qt5, check the `qmake` version and make sure th
 
 ###Building for Symbian (Qt)
 
-To build for Symbian, you need to first set up your SDK
-to use Symbian GCCE 4.6.3. See a tutorial [here](http://www.summeli.fi/?p=4220).
+To build for Symbian, you need to first set up your SDK to use Symbian GCC 4.7.3.
+See a tutorial [here](http://www.summeli.fi/?p=4220) based on the older GCCE.
+Please note: I have only compiled GCC 4.7.3 for 64-bit Linux. If you require a different
+host, please ask kindly or build from source I provided with build script included.
 
 You will need to add the following to Symbian\tools\sbs\lib\config\variants.xml:
 
 ```
-    <var name="gcce4_6_3" extends="gcce_base">
-      <env name="SBS_GCCE463BIN" type="toolchainpath" />
-      <set name="GCCEBIN" value="$(SBS_GCCE463BIN)" />
-      <set name="GCCECC" value="$(GCCEBIN)/arm-none-symbianelf-g++$(DOTEXE)" type="tool" versionCommand="$(GCCECC) -dumpversion" versionResult="4.6.3"/>
+    <var name="gcce4_7_3" extends="gcce_base">
+      <env name="SBS_GCCE473BIN" type="toolchainpath" />
+      <set name="GCCEBIN" value="$(SBS_GCCE473BIN)" />
+      <set name="GCCECC" value="$(GCCEBIN)/arm-none-symbianelf-g++$(DOTEXE)" type="tool" versionCommand="$(GCCECC) -dumpversion" versionResult="4.7.3"/>
       <set name="RUNTIME_LIBS_LIST" value="drtaeabi.dso dfpaeabi.dso"/>
-      <set name="PLATMACROS.VAR" value="GCCE_4 GCCE_4_6"/>
-      <set name="ARMMACROS.VAR" value="__GCCE_4__ __GCCE_4_6__"/>
+      <set name="PLATMACROS.VAR" value="GCCE_4 GCCE_4_7"/>
+      <set name="ARMMACROS.VAR" value="__GCCE_4__ __GCCE_4_7__"/>
       <set name="LINKER_DEFAULT_LIBS" value="-lsupc++ -lgcc -lgcc_eh"/>
       <set name="PLATMACROS.CONFIG" value="ARMV6"/>
       <set name="ARMMACROS.CONFIG" value="__MARM_ARMV6__ __ARMV6__"/>
@@ -214,8 +221,8 @@ Finally, you are ready to compile. Run the script:
     "http://qt-project.org/downloads"
 [blackberry-ndk]: <http://developer.blackberry.com/native>
     "http://developer.blackberry.com/native"
-[symbian-gcc]: <http://www.mentor.com/embedded-software/sourcery-tools/sourcery-codebench/editions/lite-edition/>
-    "http://www.mentor.com/embedded-software/sourcery-tools/sourcery-codebench/editions/lite-edition/"
+[symbian-gcc]: <http://www.github.com/xsacha/SymbianGCC/releases/>
+    "http://www.github.com/xsacha/SymbianGCC/releases/"
 
 
 ###Building For Linux (Clang 3.4)
