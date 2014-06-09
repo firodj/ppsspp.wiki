@@ -22,7 +22,7 @@ in order to get the "native" library.
 
 **Compilers**
 * **GCC ::** Minimum version of 4.7.3 is required. Anything earlier will be unable to do c++11
-* **Clang ::** Minimum version of 3.3 is required.
+* **Clang ::** Minimum version of 3.4 is required.
 * **MSVC ::** Minimum version of MSVC 2012 is required. Anything earlier will be unable to do c++11 
 
 **Build Systems or Frontends**
@@ -212,6 +212,8 @@ Finally, you are ready to compile. Run the script:
 
     ./b.sh
 
+Note: If your SDK doesn't come with GCC 4.8.2, you'll need to update the SDK.
+If your SDK defaults to GCC 4.6.3 instead, you'll need to ensure that PPSSPP uses gcc-4.8.
 
 [ppsspp-repo]: <https://github.com/hrydgard/ppsspp>
     "https://github.com/hrydgard/ppsspp"
