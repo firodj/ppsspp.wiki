@@ -17,7 +17,7 @@ in order to get the "native" library.
 * **Mac OS X ::** Xcode Command Line Tools. You will also need [Homebrew](http://brew.sh/) installed with the `sdl` package (`brew install sdl`).
 * **Android ::** You should have the latest SDK and NDK installed.
 * **Blackberry ::** You should have the [latest Native SDK][blackberry-ndk] installed. Minimum version of 10.2.0 is required.
-* **Symbian ::** You need [GCC 4.8.3][symbian-gcc] from xsacha's github and the final edition of the Nokia Qt SDK.
+* **Symbian ::** You need [GCC 4.8.3][symbian-gcc] and the NDK from xsacha's github. Note: Requires Linux 64-bit.
 * **iOS ::** OS X 10.9 Mavericks with Xcode 5 installed, preferably with iPhoneOS7.0.sdk. If compiling an unsigned binary intended for jailbroken platforms, you also need [iOSOpenDev](http://iosopendev.com/) installed with a patched iPhoneOS SDK (`iod-setup sdk`)
 
 **Compilers**
