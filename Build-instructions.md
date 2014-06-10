@@ -82,7 +82,7 @@ Note: If you want to build under Qt5, check the `qmake` version and make sure th
 
 To build for Symbian, you need to first set up your SDK to use Symbian GCC 4.8.3.
 See a tutorial [here](http://www.summeli.fi/?p=4220) based on the older GCCE.
-Please note: I have only compiled GCC 4.8.3 for 64-bit Linux. If you require a different
+Please note: I have only compiled [GCC 4.8.3][symbian-gcc] for 64-bit Linux. If you require a different
 host, please ask kindly or build from source I provided with build script included.
 
 Then simply compile the PPSSPPQt.pro with `qmake` from the SDK or the included QtCreator.
