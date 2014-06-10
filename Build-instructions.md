@@ -17,7 +17,7 @@ in order to get the "native" library.
 * **Mac OS X ::** Xcode Command Line Tools. You will also need [Homebrew](http://brew.sh/) installed with the `sdl` package (`brew install sdl`).
 * **Android ::** You should have the latest SDK and NDK installed.
 * **Blackberry ::** You should have the [latest Native SDK][blackberry-ndk] installed. Minimum version of 10.2.0 is required.
-* **Symbian ::** You need [GCC 4.7.3][symbian-gcc] from xsacha's github and the final edition of the Nokia Qt SDK.
+* **Symbian ::** You need [GCC 4.8.3][symbian-gcc] from xsacha's github and the final edition of the Nokia Qt SDK.
 * **iOS ::** OS X 10.9 Mavericks with Xcode 5 installed, preferably with iPhoneOS7.0.sdk. If compiling an unsigned binary intended for jailbroken platforms, you also need [iOSOpenDev](http://iosopendev.com/) installed with a patched iPhoneOS SDK (`iod-setup sdk`)
 
 **Compilers**
@@ -213,7 +213,6 @@ Finally, you are ready to compile. Run the script:
     ./b.sh
 
 Note: If your SDK doesn't come with GCC 4.8.2, you'll need to update the SDK.
-If your SDK defaults to GCC 4.6.3 instead, you'll need to ensure that PPSSPP uses gcc-4.8.
 
 [ppsspp-repo]: <https://github.com/hrydgard/ppsspp>
     "https://github.com/hrydgard/ppsspp"
