@@ -65,18 +65,16 @@ Qt available.
 
 A Qt-based frontend is available in the Qt/ dir.
 Open PPSSPPQt.pro with [Qt Creator 2.6+][qt-creator].
-Install SDL 1.2 if you want to use USB Gamepad.
-If the build has an error about QAudioOutput:
-- Install the package "qtmobility-dev"
+Install SDL 1.2 if you want to use USB Gamepad or improve Linux audio.
 
 For building the package via command-line, you will need to
 ensure Qt4 or Qt5 is installed for your target platform
-(on Linux: Development libraries of `qt4-qmake`, `libqt4-opengl` and `libqt4` for Qt4 and also `qt5-qmake` and `qtmultimedia5-dev` package for Qt5). After installing
-these package components, simply open up the terminal and:
+(on Linux: Development libraries are `qt4-qmake`, `libqt4-opengl` and `libqt4` for Qt4 and `qt5-qmake` and `qtmultimedia5-dev` for Qt5). After installing these package components, simply open up the terminal and:
 
-    qmake-qt4 ~/path/to/ppsspp/Qt/PPSSPPQt.pro  
+    qmake ~/path/to/ppsspp/Qt/PPSSPPQt.pro
     make
-Note: If you want to build under Qt5, check the `qmake` version and make sure that it uses Qt version 5. Alternatively, you can use QtCreator to build it under Qt5.
+
+Alternatively, you can use QtCreator to build.
 
 ###Building for Symbian (Qt)
 
