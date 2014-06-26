@@ -7,7 +7,7 @@ run:
 
     git submodule update --init
  
-in order to get the "native" library.
+in order to get the translations (lang) and the "native" and ffmpeg libraries.
 
 ###Prerequisites
 
