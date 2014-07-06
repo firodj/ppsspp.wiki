@@ -190,7 +190,14 @@ Finally, you are ready to compile. Run the script:
 
     ./b.sh
 
-Note: If your SDK doesn't come with GCC 4.8.2, you'll need to update the SDK.
+Note: It is recommended to use the QNX GCC compiler instead of the Blackberry 10 version.
+To do so, grab GCC 4.8.3 from http://community.qnx.com/sf/frs/do/downloadFile/projects.toolchain/frs.gcc.gcc_4_8/frs59763?dl=1&logged=1 (requires an account). Extract the target and host folder to your current target and host folder. Then, ensure the as and ld variants exist by using a symlink:
+
+    ln -s ntoarmv7-ld arm-unknown-nto-qnx6.6.0eabi-as
+    ln -s ntoarmv7-ld arm-unknown-nto-qnx6.6.0eabi-ld
+
+Then compile as normal.
+
 
 [ppsspp-repo]: <https://github.com/hrydgard/ppsspp>
     "https://github.com/hrydgard/ppsspp"
