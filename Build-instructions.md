@@ -13,7 +13,7 @@ in order to get the translations (lang) and the "native" and ffmpeg libraries.
 
 **Platforms**
 * **Windows ::** Microsoft Visual Studio 2013 (or Express for Windows Desktop) or higher.
-* **Linux ::** gcc/g++. Debian/Ubuntu uses the `build-essential` package. Fedora/RHEL uses the "Development Tools" package group.
+* **Linux ::** gcc/g++. Debian/Ubuntu uses the `build-essential` package. Fedora/RHEL uses the "Development Tools" package group. `libglew-dev` is also needed when using OpenGL.
 * **Mac OS X ::** Xcode Command Line Tools. You will also need [Homebrew](http://brew.sh/) installed with the `sdl` package (`brew install sdl`).
 * **Android ::** You should have the latest SDK and NDK installed.
 * **Blackberry ::** You should have the [latest Native SDK][blackberry-ndk] installed. Minimum version of 10.2.0 is required.
@@ -69,7 +69,7 @@ Install SDL 1.2 if you want to use USB Gamepad or improve Linux audio.
 
 For building the package via command-line, you will need to
 ensure Qt4 or Qt5 is installed for your target platform
-(on Linux: Development libraries are `qt4-qmake`, `libqt4-opengl` and `libqt4` for Qt4 and `qt5-qmake` and `qtmultimedia5-dev` for Qt5). After installing these package components, simply open up the terminal and:
+(on Linux: Development libraries are `qt4-qmake`, `libqt4-opengl-dev` and `libqt4-dev` for Qt4 and `qt5-qmake` and `qtmultimedia5-dev` for Qt5). After installing these package components, simply open up the terminal and:
 
     qmake ~/path/to/ppsspp/Qt/PPSSPPQt.pro
     make
