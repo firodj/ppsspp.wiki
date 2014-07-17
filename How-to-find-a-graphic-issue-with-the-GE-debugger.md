@@ -14,6 +14,6 @@ Some issues, like the screen showing entirely black, may not be graphical issues
 
 6. Copy (screenshot is fine, Ctrl-C also works) each of the tabs in the GE debugger.  It's a good idea to resize the height tall as possible if doing screenshots.  Especially important are Settings and Texture.  A screenshot of the previews at the top is also helpful (the left one is the current texture.)
 
-7. Post these in a bug (you can drag and drop upload or put them on some external site (https://gist.github.com/ is highly recommended)), up to you.)
+7. Post these in a bug.  You can drag and drop into GitHub issues to upload, or put them on some external site (https://gist.github.com/ is highly recommended), up to you.
 
 8. It's a good idea to click "Step Draw" to double check that what you found was actually drawn incorrectly (in case it is instead drawn on top of later, incorrectly - if it is, you need the log info from that.)
