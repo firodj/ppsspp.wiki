@@ -17,7 +17,7 @@ in order to get the translations (lang) and the "native" and ffmpeg libraries.
 * **Mac OS X ::** Xcode Command Line Tools. You will also need [Homebrew](http://brew.sh/) installed with the `sdl` package (`brew install sdl`).
 * **Android ::** You should have the latest SDK and NDK installed.
 * **Blackberry ::** You should have the [latest Native SDK][blackberry-ndk] installed. Minimum version of 10.2.0 is required.
-* **Symbian ::** You need [GCC 4.8.3][symbian-gcc] and the NDK from xsacha's github.
+* **Symbian ::** You need GCC 4.8.3 and the NDK from [xsacha's github][symbian-gcc].
 * **iOS ::** OS X 10.9 Mavericks with Xcode 5 installed, preferably with iPhoneOS7.0.sdk. If compiling an unsigned binary intended for jailbroken platforms, you also need [iOSOpenDev](http://iosopendev.com/) installed with a patched iPhoneOS SDK (`iod-setup sdk`)
 
 **Compilers**
@@ -59,31 +59,32 @@ the APK when you run it on your device the next time.
 
 ### Building for Qt platforms (recommended)
 
-The Qt frontend currently supports Windows, Linux, Mac OSX,
+The Qt frontend currently supports Windows, Linux, Mac OSX, iOS,
 Blackberry 10, Symbian, Meego, Maemo and any other platform that has
 Qt available.
 
 A Qt-based frontend is available in the Qt/ dir.
 Open PPSSPPQt.pro with [Qt Creator 2.6+][qt-creator].
-Install SDL 1.2 if you want to use USB Gamepad or improve Linux audio. For Qt's built-in audio, use `qtmultimedia5-dev` on Qt5.
 
 For building the package via command-line, you will need to
 ensure Qt4 or Qt5 is installed for your target platform
-(on Linux: Development libraries are `qt4-qmake`, `libqt4-opengl-dev` and `libqt4-dev` for Qt4 and `qt5-qmake` and `qtsystems5-dev` for Qt5). After installing these package components, simply open up the terminal and:
+(on Linux: Development libraries are `qt4-qmake`, `libqt4-opengl-dev` and `libqt4-dev` for Qt4 and `qt5-qmake` and `qtsystems5-dev` for Qt5. Install SDL 1.2 if you want to use USB Gamepad or improve Linux audio. For Qt's built-in audio, use `qtmultimedia5-dev` on Qt5.). After installing these package components, simply open up the terminal and:
 
     qmake ~/path/to/ppsspp/Qt/PPSSPPQt.pro
     make
 
 Alternatively, you can use QtCreator to build.
 
+For all platforms, the application is automatically packaged in to an installable file (.app for iOS and Mac OSX, .bar for Blackberry, .sis for Symbian, .deb for Maemo/Meego, .exe for Windows and a standalone binary on Linux).
+
 ###Building for Symbian (Qt)
 
-To build for Symbian, you need to first set up your SDK to use Symbian GCC 4.8.3.
-See a tutorial [here](http://www.summeli.fi/?p=4220) based on the older GCCE.
-Please note: I have only compiled [GCC 4.8.3][symbian-gcc] for 64-bit Linux. If you require a different
-host, please ask kindly or build from source I provided with build script included.
+To build for Symbian, you need to first download the SDK and GCC 4.8.3 provided on [xsacha's github][symbian-gcc].
 
-Then simply compile the PPSSPPQt.pro with `qmake` from the SDK or the included QtCreator.
+Please note: I have only compiled [GCC 4.8.3][symbian-gcc] for 64-bit Linux. If you require a different
+host, please build from source I provided with build script included.
+
+Then simply compile the PPSSPPQt.pro with `qmake` from the SDK or the included QtCreator as above.
 
 ### CMake (Other platforms)
 
@@ -143,42 +144,22 @@ The PPSSPPSDL binary will be in /path/to/ppsspp/build-osx-fat/ along with anothe
 
 Please note that SDL is **NOT** statically linked. Anyone who attempts to execute this binary must also have SDL installed on their system, perhaps through [Homebrew](http://brew.sh/) as explained above in the Prerequisites.
 
-###Building for iOS (Karen/angelXwind's method)
-
-    cd /path/to/ppsspp/
-    git pull
-    git submodule update --init
-    git submodule update
-    mkdir /path/to/ppsspp/build-ios-fat/
-    cd /path/to/ppsspp/build-ios-fat/
-    cmake -DCMAKE_TOOLCHAIN_FILE=/path/to/ppsspp/ios/ios.toolchain.cmake -GXcode /path/to/ppsspp/
-    xcodebuild -configuration Release
-
-The PPSSPP.app bundle will be in /path/to/ppsspp/build-ios-fat/Release-iphoneos/PPSSPP.app.
-
-You may then scp or afc it to /Applications/ and launch PPSSPP.
-
-If this is your first time installing PPSSPP to your iOS device, you may need to run `uicache` as mobile in a terminal session to rebuild the SpringBoard UICache, or simply reboot.
-
-###Building for iOS (unknown's method)
-
-    rm -rf build-ios
-    mkdir build-ios
-    cd build-ios
-    cmake -DCMAKE_TOOLCHAIN_FILE=../ios/ios.toolchain.cmake
-    open *.xcodeproj
-
-Then just use Xcode to build and run. See https://github.com/hrydgard/ppsspp/issues/5441 for some troubleshooting information.
-
 ###Building for iOS (CMake)
 
 Run the script:
 
     ./b.sh --ios
 
-Then open the generated project in Xcode.
+Then open the generated project in Xcode using:
+    open *.xcodeproj
+Or use the command line:
+    xcodebuild -configuration Release
 
-For more information, see: http://code.google.com/p/ios-cmake/wiki/HowTo
+The PPSSPP.app bundle will be in /path/to/ppsspp/build-ios/Release-iphoneos/PPSSPP.app. You may then scp or afc it to /Applications/ and launch PPSSPP.
+
+If this is your first time installing PPSSPP to your iOS device, you may need to run `uicache` as mobile in a terminal session to rebuild the SpringBoard UICache, or simply reboot.
+
+See https://github.com/hrydgard/ppsspp/issues/5441 for some troubleshooting information.
 
 ###Building for Blackberry (CMake)
 
@@ -198,19 +179,6 @@ To do so, grab GCC 4.8.3 from http://community.qnx.com/sf/frs/do/downloadFile/pr
 
 Then compile as normal.
 
-
-[ppsspp-repo]: <https://github.com/hrydgard/ppsspp>
-    "https://github.com/hrydgard/ppsspp"
-[ppsspp-devel]: <http://www.ppsspp.org/development.html>
-    "http://www.ppsspp.org/development.html"
-[qt-creator]: <http://qt-project.org/downloads>
-    "http://qt-project.org/downloads"
-[blackberry-ndk]: <http://developer.blackberry.com/native>
-    "http://developer.blackberry.com/native"
-[symbian-gcc]: <http://www.github.com/xsacha/SymbianGCC/releases/>
-    "http://www.github.com/xsacha/SymbianGCC/releases/"
-
-
 ###Building For Linux (Clang 3.4)
 
 In order to build it under Clang environment, you will need `clang-3.4` packages from the repository and install it. Then, you will need to run the command to locate where is `bits/c++config.h`:
@@ -224,3 +192,14 @@ Clang works perfectly with Cmake build method, so you might need to do something
     export CXX=clang++
 
 You can also put these command into `.bashrc` file to make it as a default compiler. 
+
+[ppsspp-repo]: <https://github.com/hrydgard/ppsspp>
+    "https://github.com/hrydgard/ppsspp"
+[ppsspp-devel]: <http://www.ppsspp.org/development.html>
+    "http://www.ppsspp.org/development.html"
+[qt-creator]: <http://qt-project.org/downloads>
+    "http://qt-project.org/downloads"
+[blackberry-ndk]: <http://developer.blackberry.com/native>
+    "http://developer.blackberry.com/native"
+[symbian-gcc]: <http://www.github.com/xsacha/SymbianGCC/releases/>
+    "http://www.github.com/xsacha/SymbianGCC/releases/"
