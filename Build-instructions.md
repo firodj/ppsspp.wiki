@@ -94,6 +94,8 @@ In order to build for most systems, create a build directory and run:
 
     cmake path/to/ppsspp
     make
+or:
+    ./b.sh
 
 You can specify the -G parameter to cmake to choose a generator.
 The `NMake Makefiles`, `Visual Studio 11` (projects + sln),
@@ -128,21 +130,6 @@ to get Eclipse to rebuild the project.
 
 Also note that the `Visual Studio` generators aren't compatible with compilers
 other than Microsoft's, but `NMake Makefiles` works fine.
-
-###Building for OS X (Karen/angelXwind's method)
-
-    cd /path/to/ppsspp/
-    git pull
-    git submodule update --init
-    git submodule update
-    mkdir /path/to/ppsspp/build-osx-fat/
-    cd /path/to/ppsspp/build-osx-fat/
-    cmake /path/to/ppsspp/
-    make
-
-The PPSSPPSDL binary will be in /path/to/ppsspp/build-osx-fat/ along with another folder, assets/.
-
-Please note that SDL is **NOT** statically linked. Anyone who attempts to execute this binary must also have SDL installed on their system, perhaps through [Homebrew](http://brew.sh/) as explained above in the Prerequisites.
 
 ###Building for iOS (CMake)
 
