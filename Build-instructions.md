@@ -70,10 +70,9 @@ For building the package via command-line, you will need to
 ensure Qt4 or Qt5 is installed for your target platform
 (on Linux: Development libraries are `qt4-qmake`, `libqt4-opengl-dev` and `libqt4-dev` for Qt4 and `qt5-qmake` and `qtsystems5-dev` for Qt5. Install SDL 1.2 if you want to use USB Gamepad or improve Linux audio. For Qt's built-in audio, use `qtmultimedia5-dev` on Qt5.). After installing these package components, simply open up the terminal and:
 
-    qmake ~/path/to/ppsspp/Qt/PPSSPPQt.pro
-    make
+    ./b.sh
 
-Alternatively, you can use QtCreator to build.
+Alternatively, you can use QtCreator to build PPSSPPQt.pro.
 
 For all platforms, the application is automatically packaged in to an installable file (.app for iOS and Mac OSX, .bar for Blackberry, .sis for Symbian, .deb for Maemo/Meego, .exe for Windows and a standalone binary on Linux).
 
@@ -84,7 +83,11 @@ To build for Symbian, you need to first download the SDK and GCC 4.8.3 provided 
 Please note: I have only compiled [GCC 4.8.3][symbian-gcc] for 64-bit Linux. If you require a different
 host, please build from source I provided with build script included.
 
-Then simply compile the PPSSPPQt.pro with `qmake` from the SDK or the included QtCreator as above.
+Put the GCC 4.8.3 inside the tools/gcce4/bin/ folder of the SDK. You can then run `setenv.bat` or `setenv.sh` to set the environmental variables required.
+
+Then simply compile using the Qt method above. Example:
+
+    ./b.sh
 
 ### CMake (Other platforms)
 
