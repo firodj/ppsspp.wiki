@@ -98,6 +98,7 @@ In order to build for most systems, create a build directory and run:
     cmake path/to/ppsspp
     make
 or:
+
     ./b.sh
 
 You can specify the -G parameter to cmake to choose a generator.
