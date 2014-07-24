@@ -70,7 +70,7 @@ For building the package via command-line, you will need to
 ensure Qt4 or Qt5 is installed for your target platform
 (on Linux: Development libraries are `qt4-qmake`, `libqt4-opengl-dev` and `libqt4-dev` for Qt4 and `qt5-qmake` and `qtsystems5-dev` for Qt5. Install SDL 1.2 if you want to use USB Gamepad or improve Linux audio. For Qt's built-in audio, use `qtmultimedia5-dev` on Qt5.). After installing these package components, simply open up the terminal and:
 
-    ./b.sh
+    ./b.sh --qt
 
 Alternatively, you can use QtCreator to build PPSSPPQt.pro.
 
@@ -85,7 +85,7 @@ host, please build from source I provided with build script included.
 
 Put the GCC 4.8.3 inside the tools/gcce4/bin/ folder of the SDK. You can then run `setenv.bat` or `setenv.sh` to set the environmental variables required.
 
-Then simply compile using the Qt method above. Example:
+Then compile and package with:
 
     ./b.sh
 
@@ -97,6 +97,7 @@ In order to build for most systems, create a build directory and run:
 
     cmake path/to/ppsspp
     make
+
 or:
 
     ./b.sh
