@@ -72,7 +72,7 @@ ensure Qt4 or Qt5 is installed for your target platform
 
     ./b.sh --qt
 
-Alternatively, you can use QtCreator to build PPSSPPQt.pro.
+Alternatively, you can use qmake PPSSPPQt.pro && make.
 
 For all platforms, the application is automatically packaged in to an installable file (.app for iOS and Mac OSX, .bar for Blackberry, .sis for Symbian, .deb for Maemo/Meego, .exe for Windows and a standalone binary on Linux).
 
