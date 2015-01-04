@@ -17,6 +17,7 @@ iz | InstallZip
 km | KeyMapping
 mc | MappableControls
 ms | MainSettings
+n | Networking
 sc | Screen
 st | Store
 sy | System
