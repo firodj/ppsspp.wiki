@@ -76,7 +76,9 @@ Alternatively, you can use qmake PPSSPPQt.pro && make.
 
 For all platforms, the application is automatically packaged in to an installable file (.app for iOS and Mac OSX, .bar for Blackberry, .sis for Symbian, .deb for Maemo/Meego, .exe for Windows and a standalone binary on Linux).
 
-If upon the command you get `qmake: could not find a Qt installation of ''`, you can install `qt5-default` to make it work.
+If upon the command you get `qmake: could not find a Qt installation of ''`, you can install `qt5-default` package to make it work.
+
+If at some point of building, you get an error that `lrelease` could not be found, install `qttools5-dev-tools` package.
 
 ###Building for Symbian (Qt)
 
