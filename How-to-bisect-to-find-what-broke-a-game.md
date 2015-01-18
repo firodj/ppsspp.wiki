@@ -30,7 +30,7 @@ If it doesn't work, you'll have to go back to the previous step, first tell git:
 git bisect bad
 ```
 
-And then go back to the previous step and checkout / submodule update an older version until you find the working one.  You can try going back farther, like 500 commits or 1000.  Bisecting 100 commits is still not a ton of steps, don't worry.
+And then go back to the previous step and checkout / submodule update an older version until you find the working one.  You can try going back farther, like 500 commits or 1000.  Bisecting 1000 commits is still not a ton of steps, don't worry.
 
 From here on it automatically picks a new revision (using the most optimal choices it can) to test next. Just keep answering it by compiling, and then using `git bisect good`, or `git bisect bad`. Don't forget to `git submodule update` before compiling each time.
 
