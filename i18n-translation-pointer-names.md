@@ -4,24 +4,24 @@ Pointer name | Translation section name
 --- | ---
 a | Audio
 co | Controls
-cr | PSPCredits
 cw | CwCheats
-di | Dialog
 des | DesktopUI
 dev | Developer
+di | Dialog
 e | Error
-ge | General
 ga | Game
+ge | General
 gr | Graphics
 iz | InstallZip
 km | KeyMapping
-mc | MappableControls
 ms | MainSettings
+mc | MappableControls
 n | Networking
+ps | PostShaders
+cr | PSPCredits
 sc | Screen
 st | Store
 sy | System
-ps | PostShaders
 u | Upgrade
 
 Example syntax in code:
