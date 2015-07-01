@@ -1,24 +1,27 @@
 In order to have a consistent code-base in PPSSPP, please use these pointer names when you require a translated string somewhere:
 
-Pointer name | Translation section name
+Pointer name | Translation category name
 --- | ---
 a | Audio
 co | Controls
+cr | PSPCredits
 cw | CwCheats
 des | DesktopUI
 dev | Developer
 di | Dialog
 e | Error
 ga | Game
-ge | General
 gr | Graphics
 iz | InstallZip
 km | KeyMapping
-ms | MainSettings
 mc | MappableControls
+mm | MainMenu
+ms | MainSettings
 n | Networking
+pa | Pause
 ps | PostShaders
-cr | PSPCredits
+rp | Reporting
+sa | Savedata
 sc | Screen
 st | Store
 sy | System
