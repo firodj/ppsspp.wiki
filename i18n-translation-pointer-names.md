@@ -9,7 +9,7 @@ cw | CwCheats
 des | DesktopUI
 dev | Developer
 di | Dialog
-e | Error
+err | Error
 ga | Game
 gr | Graphics
 iz | InstallZip
