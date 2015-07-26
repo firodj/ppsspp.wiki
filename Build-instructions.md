@@ -155,7 +155,7 @@ The PPSSPP.app bundle will be in /path/to/ppsspp/build-ios/Release-iphoneos/PPSS
 
 If this is your first time installing PPSSPP to your iOS device, you may need to run `uicache` as mobile in a terminal session to rebuild the SpringBoard UICache, or simply reboot.
 
-See https://github.com/hrydgard/ppsspp/issues/5441 for some troubleshooting information.
+See https://github.com/hrydgard/ppsspp/issues/5441 and https://github.com/hrydgard/ppsspp/issues/7880 for some troubleshooting information.
 
 ###Building for Blackberry (CMake)
 
