@@ -52,7 +52,10 @@ or, on Windows:
 
 in android/. You may need to tweak the paths in the ab file.
 
-Then just open the project in Eclipse and run on your device.
+Then just open the project in Eclipse and run on your device. Alternately,
+you may run `android update project --path "ppsspp-dir/android/"` and
+`ant release` to build without the need for Eclipse.
+
 When you make changes to the native code, you may have to refresh
 or add a few spaces to PPSSPPActivity.java for Eclipse to rebuild
 the APK when you run it on your device the next time.
