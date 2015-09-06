@@ -7,7 +7,9 @@ run:
 
     git submodule update --init
  
-in order to get the translations (lang) and the "native" and ffmpeg libraries.
+in order to get the translations (lang) and ffmpeg libraries.
+
+There used to be another submodule called "native" but it's been merged into ppsspp.
 
 ###Prerequisites
 
