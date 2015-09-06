@@ -12,7 +12,7 @@ in order to get the translations (lang) and the "native" and ffmpeg libraries.
 ###Prerequisites
 
 **Platforms**
-* **Windows ::** Microsoft Visual Studio 2013 (or Express for Windows Desktop) or higher.
+* **Windows ::** Microsoft Visual Studio 2015 Community Edition or higher.
 * **Linux ::** gcc/g++. Debian/Ubuntu uses the `build-essential` package. Fedora/RHEL uses the "Development Tools" package group.
 * **Mac OS X ::** Xcode Command Line Tools. You will also need [Homebrew](http://brew.sh/) installed with the `sdl` and `cmake` packages (`brew install sdl2 cmake`).
 * **Android ::** You should have the latest SDK and NDK installed.
