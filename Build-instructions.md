@@ -9,7 +9,7 @@ run:
  
 in order to get the translations (lang) and ffmpeg libraries.
 
-There used to be another submodule called "native" but it's been merged into ppsspp, and now resided in ext/.
+There used to be another submodule called "native" but it's been merged into ppsspp, and now resides in ext/.
 
 ###Prerequisites
 
