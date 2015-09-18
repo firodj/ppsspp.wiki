@@ -20,7 +20,7 @@ There used to be another submodule called "native" but it's been merged into pps
 * **Android ::** You should have the latest SDK and NDK installed.
 * **Blackberry ::** You should have the [latest Native SDK][blackberry-ndk] installed. Minimum version of 10.2.0 is required.
 * **Symbian ::** You need GCC 4.8.3 and the NDK from [xsacha's github][symbian-gcc].
-* **iOS ::** OS X 10.9 Mavericks with Xcode 5 installed, preferably with iPhoneOS7.0.sdk. If compiling an unsigned binary intended for jailbroken platforms, you also need [iOSOpenDev](http://iosopendev.com/) installed with a patched iPhoneOS SDK (`iod-setup sdk`)
+* **iOS ::** OS X 10.10+ with Xcode 6+ installed. If compiling a fakesigned binary intended for jailbroken iOS, you also need [iOSOpenDev](http://iosopendev.com/) installed with a patched iPhoneOS SDK (`sudo iod-setup sdk`)
 
 **Compilers**
 * **GCC ::** Minimum version of 4.7.3 is required. Anything earlier will be unable to do c++11
