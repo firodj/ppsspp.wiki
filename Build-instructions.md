@@ -73,7 +73,7 @@ Open PPSSPPQt.pro with [Qt Creator 2.6+][qt-creator].
 
 For building the package via command-line, you will need to
 ensure Qt4 or Qt5 is installed for your target platform
-(on Linux: Development libraries are `qt4-qmake`, `libqt4-opengl-dev` and `libqt4-dev` for Qt4 and `qt5-qmake` and `qtsystems5-dev` for Qt5. Install SDL 1.2 if you want to use USB Gamepad or improve Linux audio. For Qt's built-in audio, use `qtmultimedia5-dev` on Qt5.). After installing these package components, simply open up the terminal and:
+(on Linux: Development libraries are `qt4-qmake`, `libqt4-opengl-dev` and `libqt4-dev` for Qt4 and `qt5-qmake` and `qtsystems5-dev` and `qttools5-dev-tools` for Qt5. Install SDL 1.2 if you want to use USB Gamepad or improve Linux audio. For Qt's built-in audio, use `qtmultimedia5-dev` on Qt5.). After installing these package components, simply open up the terminal and:
 
     ./b.sh --qt
 
@@ -83,7 +83,6 @@ For all platforms, the application is automatically packaged in to an installabl
 
 If upon the command you get `qmake: could not find a Qt installation of ''`, you can install `qt5-default` package to make it work.
 
-If at some point of building, you get an error that `lrelease` could not be found, install `qttools5-dev-tools` package.
 
 ###Building for Symbian (Qt)
 
