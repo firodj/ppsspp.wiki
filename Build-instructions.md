@@ -5,7 +5,7 @@
 First of all, after having checked out the source, don't forget to
 run:
 
-    git submodule update --init
+    git submodule update --init --recursive
  
 in order to get the translations (lang) and ffmpeg libraries.
 
