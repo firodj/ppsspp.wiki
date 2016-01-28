@@ -8,7 +8,7 @@ Some issues, like the screen showing entirely black, may not be graphical issues
 
 3. Click "Step Frame" to stop at the start of the next frame.
 
-4. Click "Step Prim" until you see the area that is being drawn improperly highlighted in red.
+4. Click "Step Prim" until you see the area that is being drawn improperly highlighted in red.  Make sure ONLY the wrong area is red - if the entire screen is red, it's keep hitting Step Prim.
 
 5. If that takes too long, you can click "Step Tex" or "Step Draw" to go faster.  But, you eventually need to click "Step Prim" and have it highlight the area that has the problem.  If you pass it with "Step Tex", you'll have to start over from "Step Frame".
 
