@@ -23,8 +23,8 @@ There used to be another submodule called "native" but it's been merged into pps
 * **iOS ::** OS X 10.10+ with Xcode 6+ installed. If compiling a fakesigned binary intended for jailbroken iOS, you also need [iOSOpenDev](http://iosopendev.com/) installed with a patched iPhoneOS SDK (`sudo iod-setup sdk`)
 
 **Compilers**
+* **Clang ::** Minimum version of 3.4 is required. Clang is preferred over GCC.
 * **GCC ::** Minimum version of 4.7.3 is required. Anything earlier will be unable to do c++11
-* **Clang ::** Minimum version of 3.4 is required.
 * **MSVC ::** Minimum version of MSVC 2012 is required. Anything earlier will be unable to do c++11 
 
 **Build Systems or Frontends**
@@ -116,6 +116,7 @@ The `NMake Makefiles`, `Visual Studio 11` (projects + sln),
 
 Alternatively, run `b.sh`, on Linux, which will create the directory for you.
 If you are on Windows, you will need GNU and CMake to run the bash scripts.
+
 
 ###Building for Android (CMake)
 
