@@ -24,12 +24,12 @@ There used to be another submodule called "native" but it's been merged into pps
 
 **Compilers**
 * **Clang ::** Minimum version of 3.4 is required. Clang is preferred over GCC.
-* **GCC ::** Minimum version of 4.7.3 is required. Anything earlier will be unable to do c++11
-* **MSVC ::** Minimum version of MSVC 2012 is required. Anything earlier will be unable to do c++11 
+* **GCC ::** Minimum version of 4.8 is required.
+* **MSVC ::** Minimum version of MSVC 2015 is required (though 2013 may be close to working).
 
 **Build Systems or Frontends**
-* **CMake ::** Minimum version of 2.8.8 is required.
-* **Qt ::** Minimum version of 4.7 is required. All versions of Qt5 are known to work. This can make use of SDL1.2 (below) to allow controllers and improve audio.
+* **CMake ::** Minimum version of 3.6 is required.
+* **Qt ::** Minimum version of 5.0 is required. All versions of Qt5 are known to work. This can make use of SDL1.2 (below) to allow controllers and improve audio.
 * **SDL ::** To target the SDL frontend, install the libsdl1.2 development headers. This is called libsdl1.2-dev on Debian/Ubuntu, SDL-devel on Fedora/RHEL, sdl12 on BSD ports.
 
 Now, the actual building:
@@ -64,38 +64,18 @@ the APK when you run it on your device the next time.
 
 ### Building for Qt platforms (recommended)
 
-The Qt frontend currently supports Windows, Linux, Mac OSX, iOS,
-Blackberry 10, Symbian, Meego, Maemo and any other platform that has
-Qt available.
+The Qt frontend currently supports Linux and any other platform that has
+Qt available (though not officially, apart from Linux). We use CMake to build for Qt.
 
 A Qt-based frontend is available in the Qt/ dir.
-Open PPSSPPQt.pro with [Qt Creator 2.6+][qt-creator].
 
 For building the package via command-line, you will need to
-ensure Qt4 or Qt5 is installed for your target platform
-(on Linux: Development libraries are `qt4-qmake`, `libqt4-opengl-dev` and `libqt4-dev` for Qt4 and `qt5-qmake` and `qtsystems5-dev` and `qttools5-dev-tools` for Qt5. Install SDL 1.2 if you want to use USB Gamepad or improve Linux audio. For Qt's built-in audio, use `qtmultimedia5-dev` on Qt5.). After installing these package components, simply open up the terminal and:
+ensure Qt5 is installed for your target platform
+(on Linux: Development libraries are `qt5-qmake` and `qtsystems5-dev` and `qttools5-dev-tools` for Qt5. Install SDL 1.2 if you want to use USB Gamepad or improve Linux audio. For Qt's built-in audio, use `qtmultimedia5-dev` on Qt5.). After installing these package components, simply open up the terminal and:
 
     ./b.sh --qt
 
-Alternatively, you can use qmake PPSSPPQt.pro && make.
-
-For all platforms, the application is automatically packaged in to an installable file (.app for iOS and Mac OSX, .bar for Blackberry, .sis for Symbian, .deb for Maemo/Meego, .exe for Windows and a standalone binary on Linux).
-
-If upon the command you get `qmake: could not find a Qt installation of ''`, you can install `qt5-default` package to make it work.
-
-
-###Building for Symbian (Qt)
-
-To build for Symbian, you need to first download the SDK and GCC 4.8.3 provided on [xsacha's github][symbian-gcc].
-
-Please note: I have only compiled [GCC 4.8.3][symbian-gcc] for 64-bit Linux. If you require a different
-host, please build from source I provided with build script included.
-
-Put the GCC 4.8.3 inside the tools/gcce4/bin/ folder of the SDK. You can then run `setenv.bat` or `setenv.sh` to set the environmental variables required.
-
-Then compile and package with:
-
-    ./b.sh
+For all platforms, the application is automatically packaged in to an installable file (.app for iOS and Mac OSX, .exe for Windows and a standalone binary on Linux).
 
 ### CMake (Other platforms)
 
@@ -164,23 +144,6 @@ If this is your first time installing PPSSPP to your iOS device, you may need to
 
 See https://github.com/hrydgard/ppsspp/issues/5441 and https://github.com/hrydgard/ppsspp/issues/7880 for some troubleshooting information.
 
-###Building for Blackberry (CMake)
-
-To set up your environment for cross-compiling you must use:
-
-    source ~/bbndk/bbndk-env.sh
-
-Finally, you are ready to compile. Run the script:
-
-    ./b.sh
-
-Note: It is recommended to use the QNX GCC compiler instead of the Blackberry 10 version.
-To do so, grab GCC 4.8.3 from http://community.qnx.com/sf/frs/do/downloadFile/projects.toolchain/frs.gcc.gcc_4_8/frs59763?dl=1&logged=1 (requires an account). Extract the target and host folder to your current target and host folder. Then, ensure the as and ld variants exist by using a symlink:
-
-    ln -s ntoarmv7-as arm-unknown-nto-qnx6.6.0eabi-as
-    ln -s ntoarmv7-ld arm-unknown-nto-qnx6.6.0eabi-ld
-
-Then compile as normal.
 
 ###Building For Linux (Clang 3.4)
 
