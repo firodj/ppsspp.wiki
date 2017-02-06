@@ -62,7 +62,7 @@ When you make changes to the native code, you may have to refresh
 or add a few spaces to PPSSPPActivity.java for Eclipse to rebuild
 the APK when you run it on your device the next time.
 
-### Building for Qt platforms (recommended)
+### Building for Qt platforms
 
 The Qt frontend currently supports Linux and any other platform that has
 Qt available (though not officially, apart from Linux). We use CMake to build for Qt.
@@ -71,7 +71,7 @@ A Qt-based frontend is available in the Qt/ dir.
 
 For building the package via command-line, you will need to
 ensure Qt5 is installed for your target platform
-(on Linux: Development libraries are `qt5-qmake` and `qtsystems5-dev` and `qttools5-dev-tools` for Qt5. Install SDL 1.2 if you want to use USB Gamepad or improve Linux audio. For Qt's built-in audio, use `qtmultimedia5-dev` on Qt5.). After installing these package components, simply open up the terminal and:
+(on Linux: Development libraries are `qt5-qmake qtsystems5-dev qtmultimedia5-dev qttools5-dev-tools` for Qt5. Install SDL 1.2 if you want to use USB Gamepad or improve Linux audio. For Qt's built-in audio, use `qtmultimedia5-dev` on Qt5.). After installing these package components, simply open up the terminal and:
 
     ./b.sh --qt
 
