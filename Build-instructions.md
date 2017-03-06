@@ -136,7 +136,13 @@ Then open the generated project in Xcode using:
 Or use the command line:
     xcodebuild -configuration Release
 
-(Actually, I had to use ```cmake -DCMAKE_TOOLCHAIN_FILE=./cmake/Toolchains/ios.cmake -DIOS_PLATFORM=OS -H. -Bbuild.ios -GXcode``` to get an xcodeproj ) 
+Alternate method which seems to work better:
+
+```cmake -DCMAKE_TOOLCHAIN_FILE=./cmake/Toolchains/ios.cmake -DIOS_PLATFORM=OS -H. -Bbuild.ios -GXcode```
+cd build.ios
+open PPSSPP.xcodeproj
+
+Then go to the target, and set developer profile as iOS developer. Go to the General tab of the target and check the box to automatically manage signing. After that, things should work. 
 
 The PPSSPP.app bundle will be in /path/to/ppsspp/build-ios/Release-iphoneos/PPSSPP.app. You may then scp or afc it to /Applications/ and launch PPSSPP.
 
