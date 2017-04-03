@@ -1,6 +1,6 @@
 ###Basic build instructions
 
-(for more detailed instructions, see [the development page][ppsspp-devel])
+(for additional information that's partially outdated, see [the development page][ppsspp-devel])
 
 First of all, after having checked out the source, don't forget to
 run:
