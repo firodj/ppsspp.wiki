@@ -34,13 +34,13 @@ There used to be another submodule called "native" but it's been merged into pps
 
 Now, the actual building:
 
-###Building for Windows
+### Building for Windows
 
 Open the solution and just build, it'll work. You may just need
 to set up a path or two to the Windows SDK (which includes the DX SDK)
 nowadays. A step-by-step compiling guide can be found [here](http://forums.ppsspp.org/showthread.php?tid=5231).
 
-###Building for Android
+### Building for Android
 
 Install the Android SDK and NDK.
 
@@ -151,7 +151,7 @@ If this is your first time installing PPSSPP to your iOS device, you may need to
 See https://github.com/hrydgard/ppsspp/issues/5441 and https://github.com/hrydgard/ppsspp/issues/7880 for some troubleshooting information.
 
 
-###Building For Linux (Clang 3.4)
+### Building For Linux (Clang 3.4)
 
 In order to build it under Clang environment, you will need `clang-3.4` packages from the repository and install it. Then, you will need to run the command to locate where is `bits/c++config.h`:
 
