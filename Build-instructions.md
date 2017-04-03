@@ -2,14 +2,11 @@
 
 (for additional information that's partially outdated, see [the development page][ppsspp-devel])
 
-First of all, after having checked out the source, don't forget to
-run:
+Install git and check out the source code. Afterwards, run (important!):
 
     git submodule update --init --recursive
  
-in order to get the translations (lang) and ffmpeg libraries.
-
-There used to be another submodule called "native" but it's been merged into ppsspp, and now resides in ext/.
+in order to get the translations (lang), ffmpeg libraries, and other submodules.
 
 ### Prerequisites
 
