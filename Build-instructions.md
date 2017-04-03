@@ -1,4 +1,4 @@
-###Basic build instructions
+### Basic build instructions
 
 (for additional information that's partially outdated, see [the development page][ppsspp-devel])
 
@@ -11,7 +11,7 @@ in order to get the translations (lang) and ffmpeg libraries.
 
 There used to be another submodule called "native" but it's been merged into ppsspp, and now resides in ext/.
 
-###Prerequisites
+### Prerequisites
 
 **Platforms**
 * **Windows ::** Microsoft Visual Studio 2015 Community Edition or higher.
