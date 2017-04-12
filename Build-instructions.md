@@ -2,7 +2,7 @@
 
 (for additional information that's partially outdated, see [the development page][ppsspp-devel])
 
-Install git and check out the source code. Afterwards, run (important!):
+Install git and check out the source code (git clone https://github.com/hrydgard/ppsspp.git , or fork and clone that). Afterwards, run (this is important!):
 
     git submodule update --init --recursive
  
