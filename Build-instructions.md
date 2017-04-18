@@ -95,7 +95,7 @@ Alternatively, run `b.sh`, on Linux, which will create the directory for you.
 If you are on Windows, you will need GNU and CMake to run the bash scripts.
 
 
-###Building for Android (CMake)
+### Building for Android (CMake)
 
 This is not recommended and may not be maintained.
 Please use the method mentioned earlier.
@@ -122,7 +122,7 @@ to get Eclipse to rebuild the project.
 Also note that the `Visual Studio` generators aren't compatible with compilers
 other than Microsoft's, but `NMake Makefiles` works fine.
 
-###Building for iOS (CMake)
+### Building for iOS (CMake)
 
 Run the script:
 
