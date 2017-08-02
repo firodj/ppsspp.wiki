@@ -11,7 +11,7 @@ in order to get the translations (lang), ffmpeg libraries, and other submodules.
 ### Prerequisites
 
 **Platforms**
-* **Windows ::** Microsoft Visual Studio 2015 Community Edition or higher.
+* **Windows ::** Microsoft Visual Studio 2015 Community Edition or higher. NOTE: It is necessary to install the Visual Studio component "C++ support for Windows XP".
 * **Linux ::** gcc/g++. Debian/Ubuntu uses the `build-essential` package. Fedora/RHEL uses the "Development Tools" package group.
 * **Mac OS X ::** Xcode Command Line Tools. You will also need [Homebrew](http://brew.sh/) installed with the `sdl` and `cmake` packages (`brew install sdl2 cmake`).
 * **Android ::** You should have the latest SDK and NDK installed.
