@@ -20,6 +20,7 @@ ms | MainSettings
 n | Networking
 pa | Pause
 ps | PostShaders
+ri | RemoteISO
 rp | Reporting
 sa | Savedata
 sc | Screen
