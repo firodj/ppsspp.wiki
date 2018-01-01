@@ -24,6 +24,7 @@ ri | RemoteISO
 rp | Reporting
 sa | Savedata
 sc | Screen
+si | SysInfo
 st | Store
 sy | System
 u | Upgrade
