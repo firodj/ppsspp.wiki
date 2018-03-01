@@ -72,6 +72,15 @@ ensure Qt5 is installed for your target platform
 
     ./b.sh --qt
 
+On Mac, you can use brew to install the required dependencies:
+
+    brew upgrade
+    brew install qt
+
+Then build using (this is new):
+
+    ./b.sh --qtbrew
+
 For all platforms, the application is automatically packaged in to an installable file (.app for iOS and Mac OSX, .exe for Windows and a standalone binary on Linux).
 
 ### CMake (Other platforms)
