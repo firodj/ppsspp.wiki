@@ -37,7 +37,12 @@ Open the solution and just build, it'll work. You may just need
 to set up a path or two to the Windows SDK (which includes the DX SDK)
 nowadays. A step-by-step compiling guide can be found [here](http://forums.ppsspp.org/showthread.php?tid=5231).
 
-### Building for Android
+### Building for Android with Android Studio
+
+Open the PPSSPP folder as a project in Android Studio and build and run. Everything should work, provided you have installed the NDK properly.
+
+
+### Building for Android with Eclipse and the NDK
 
 Install the Android SDK and NDK.
 
