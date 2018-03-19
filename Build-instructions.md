@@ -32,7 +32,7 @@ in order to get the translations (lang), ffmpeg libraries, and other submodules.
 * A front-end development kit, either
     * **Qt ::** Minimum version of 5.0 is required. All versions of Qt5 are known to work. This can make use of SDL1.2 (below) to allow controllers and improve audio.
     * or **SDL ::** To target the SDL frontend, install the libsdl1.2 development headers. This is called libsdl1.2-dev on Debian/Ubuntu, SDL-devel on Fedora/RHEL, sdl12 on BSD ports.
-* **ffmpeg ::** Ne very careful about using a system FFmpeg.  The FFmpeg API changes frequently, and different versions than what PPSSPP is built for are known to result in crashes and broken music/videos within games.  Use the ffmpeg submodule instead to have it work properly.
+* **ffmpeg ::** Be very careful about using a system FFmpeg.  The FFmpeg API changes frequently, and different versions than what PPSSPP is built for are known to result in crashes and broken music/videos within games.  Use the ffmpeg submodule instead to have it work properly.
 * **GLEW**
 * **libglvnd** (on some platforms)
 * **Snappy**, the file compression tool by Google
