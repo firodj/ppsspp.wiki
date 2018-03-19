@@ -1,4 +1,4 @@
-### Basic build instructions
+### Download the source code
 
 (for additional information that's partially outdated, see [the development page][ppsspp-devel])
 
@@ -12,7 +12,7 @@ in order to get the translations (lang), ffmpeg libraries, and other submodules.
 
 ### Prerequisites
 
-**Platforms**
+**Supported Platforms**
 * **Windows ::** Microsoft Visual Studio 2015 Community Edition or higher. NOTE: It is necessary to install the Visual Studio component "C++ support for Windows XP".
 * **Linux ::** gcc/g++. Debian/Ubuntu uses the `build-essential` package. Fedora/RHEL uses the "Development Tools" package group.
 * **Mac OS X ::** Xcode Command Line Tools. You will also need [Homebrew](http://brew.sh/) installed with the `sdl` and `cmake` packages (`brew install sdl2 cmake`).
@@ -21,15 +21,21 @@ in order to get the translations (lang), ffmpeg libraries, and other submodules.
 * **Symbian ::** You need GCC 4.8.3 and the NDK from [xsacha's github][symbian-gcc].
 * **iOS ::** OS X 10.10+ with Xcode 6+ installed. If compiling a fakesigned binary intended for jailbroken iOS, you also need [iOSOpenDev](http://iosopendev.com/) installed with a patched iPhoneOS SDK (`sudo iod-setup sdk`)
 
-**Compilers**
+**Compilers** --- you will need one of the following:
 * **Clang ::** Minimum version of 3.4 is required. Clang is preferred over GCC.
 * **GCC ::** Minimum version of 4.8 is required.
 * **MSVC ::** Minimum version of MSVC 2015 is required (though 2013 may be close to working).
 
-**Build Systems or Frontends**
-* **CMake ::** Minimum version of 3.6 is required.
-* **Qt ::** Minimum version of 5.0 is required. All versions of Qt5 are known to work. This can make use of SDL1.2 (below) to allow controllers and improve audio.
-* **SDL ::** To target the SDL frontend, install the libsdl1.2 development headers. This is called libsdl1.2-dev on Debian/Ubuntu, SDL-devel on Fedora/RHEL, sdl12 on BSD ports.
+**CMake** (minimum version of 3.6) is also required.
+
+**Frameworks and libraries** --- you will need all of these:
+* A front-end development kit, either
+    * **Qt ::** Minimum version of 5.0 is required. All versions of Qt5 are known to work. This can make use of SDL1.2 (below) to allow controllers and improve audio.
+    * or **SDL ::** To target the SDL frontend, install the libsdl1.2 development headers. This is called libsdl1.2-dev on Debian/Ubuntu, SDL-devel on Fedora/RHEL, sdl12 on BSD ports.
+* **ffmpeg**
+* **GLEW**
+* **libglvnd**
+* **Snappy**, the file compression tool by Google
 
 Now, the actual building:
 
