@@ -14,7 +14,7 @@ In [Arm64CompVFPU.cpp](https://github.com/hrydgard/ppsspp/blob/master/Core/MIPS/
 
 Remove "// " from the first one, and put it on the second one instead.  This disables all the instructions in the file.
 
-Next, do the same thing in Arm64CompLoadStore.cpp, Arm64CompFPU.cpp, and Arm64CompALU.cpp.  Now compile and run - it should be much slower.  If the bug doesn't happen, that's a good sign.  If it doesn't, time to abort - we're chasing our tail here.
+Next, do the same thing in Arm64CompLoadStore.cpp, Arm64CompFPU.cpp, and Arm64CompALU.cpp.  Now compile and run - it should be much slower.  If the bug doesn't happen, that's a good sign.  If it does, time to abort - we're chasing our tail here.
 
 Assuming it was one of those, the next thing to do is narrow down which file.  Arm64CompVFPU.cpp is probably most likely, so try undoing the change in the three other files.  when you run it this time, it should be much faster.  If the bug doesn't happen, it's in that file.  If it does happen, then try the other files one by one.
 
