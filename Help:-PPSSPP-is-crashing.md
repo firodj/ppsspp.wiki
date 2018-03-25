@@ -45,3 +45,15 @@ This can help you find if there's a certain version of PPSSPP that used to work,
 Try to find a good way to reproduce the crash, and create a log of the crash.  On Android, an "adb logcat" can help a lot, and on Windows, running DebugLog from a git build will generate a log.
 
 Make sure to search for an issue first, and if you can't find one, create one.  Remember to include as much information as you can.
+
+## If you can't get any log/error message
+
+### For Windows
+Try to run PPSSPP in safe mode or with clean boot enabled
+
+Turn off any programs that might cause issues
+
+### For Android/iOS
+Turn off any apps that might cause issues
+
+Restart your Device
