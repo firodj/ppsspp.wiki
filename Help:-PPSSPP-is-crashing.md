@@ -7,11 +7,11 @@ Many games work in PPSSPP, and we're always fixing bugs.
 Some settings, especially ones meant for speed, can cause crashes.  Under System, there's a way to reset PPSSPP's settings to defaults.  Try this first of all.
 
 Otherwise, try turning off (in order):
- * Multithreaded (under System)
  * Enable cheats (under System)
  * Enable networking/WLAN (under Network)
  * Fast memory (under System)
  * Retain changed textures (under Graphics)
+ * Disable slow framebuffer effects (under Graphics - uncheck it to turn off disabling)
  * Anything under hacks in Audio or Graphics
  * Frameskipping (under Graphics)
  * Simulate block transfer effects (under Graphics - only if you have to)
@@ -24,7 +24,7 @@ If you had to turn off "Simulate block transfer effects", "Frameskipping", or "F
 
 Check the CRC of your ISO, and make sure it's a good copy.  Sometimes files can become corrupt, and if you downloaded it, you may easily get a hacked/broken/partial disc.  See [the FAQ](http://ppsspp.org/faq.html) to learn how to get games that will work properly.
 
-## Step 4: Update your drivers
+## Step 4: Update your drivers (PC only)
 
 Even if you play other amazing games which don't crash, your video drivers can still be the problem.  Emulators tend to use features of video drivers that most other games don't.  Authors of emulators routinely discover bugs in video drivers for this reason.
 
@@ -36,7 +36,7 @@ PPSSPP often gets fixes and updates.  Even if you're using the latest stable ver
 
 ## Step 6: Check the forum and reports
 
-[PPSSPP's forum] (http://forums.ppsspp.org/) has info on whether the game works for other people, and [PPSSPP's reporting section] (http://report.ppsspp.org/games) logs reports people made from PPSSPP, along with their system details.
+[PPSSPP's forum](http://forums.ppsspp.org/) has info on whether the game works for other people, and [PPSSPP's reporting section](http://report.ppsspp.org/games) logs reports people made from PPSSPP, along with their system details.
 
 This can help you find if there's a certain version of PPSSPP that used to work, or a certain CRC that's known broken, or even if it just has never worked for anyone.
 
