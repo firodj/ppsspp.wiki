@@ -10,7 +10,7 @@ Here's how you do it:
 * Press record
 * You'll see something like the following written in the log console:
 
-    N[G3D]: Debugger\Record.cpp:386 Recording filename: C:\dev\ppsspp\Windows\..\memstick/PSP/SYSTEM/DUMP//ULESxxxxx_yyyy.ppdmp
-    N[SYSTEM]: Debugger\Record.cpp:623 Recording finished
+        N[G3D]: Debugger\Record.cpp:386 Recording filename: C:\dev\ppsspp\Windows\..\memstick/PSP/SYSTEM/DUMP//ULESxxxxx_yyyy.ppdmp
+        N[SYSTEM]: Debugger\Record.cpp:623 Recording finished
 
 * Take this file and upload it or email it or whatever.
