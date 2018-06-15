@@ -7,7 +7,7 @@ See these:
 
 # Tell us all about what's happening
 
-First of all provides us with basic information so we can have enough information to help.  Tell us what's wrong and what you've tried.  Be specific.
+First of all, provide us with basic information so we can have enough information to help.  Tell us what's wrong and what you've tried.  Be specific.
 
 People often forget:
  * What game (or games) the problem happens in
